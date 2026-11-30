@@ -1,0 +1,5 @@
+name = "OneXRP"
+defaultTargets = ["OneXRP"]
+
+[[lean_lib]]
+name = "OneXRP"
